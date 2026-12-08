@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Geo052+%F0%9F%91%8B;Ing.+en+Desarrollo+de+Software;Developer+Blockchain+Web3;Seguridad+%7C+Datos+%7C+Full+Stack" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Desarrollador+de+Software;IA+%C2%B7+Datos+%C2%B7+Automatizaci%C3%B3n;Agentes+(MCP)+%26+LLMs;Python+%C2%B7+PyTorch+%C2%B7+PostgreSQL" alt="Typing SVG" />
 
-### Estudiante de Ing. en Desarrollo de Software · Developer Blockchain Web3
+# Carles Geovanny Rivera Marroquín
 
-Construyo software enfocado en **seguridad, datos y experiencias full stack**.
-Me gusta convertir problemas complejos en sistemas limpios, medibles y bien documentados.
+**Desarrollador de Software · IA, Data Science & Automatización**
+
+Estudiante de último año de **Ing. en Desarrollo de Software** (UFG) · Participante de **GCI Data Science and AI**, Matsuo Lab (Universidad de Tokio)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Geovanny001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Geovanny001)
-[![Instagram](https://img.shields.io/badge/Instagram-carles__rivera05-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/carles_rivera05)
+[![Email](https://img.shields.io/badge/Email-carlesriveramarroquin%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlesriveramarroquin@gmail.com)
+[![Ubicación](https://img.shields.io/badge/San_Salvador-El_Salvador-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
@@ -16,83 +18,131 @@ Me gusta convertir problemas complejos en sistemas limpios, medibles y bien docu
 
 ## Sobre mí
 
-- 🎓 Cursando **Ingeniería en Desarrollo de Software**.
-- 🔗 Interesado en **Blockchain / Web3** y arquitecturas descentralizadas.
-- 🛡️ Construyo herramientas de **SOC, telemetría de red y detección de anomalías**.
-- 🧠 Disfruto el ML aplicado: modelos que resuelven problemas reales, no demos.
-- 📚 Aprendiendo constantemente sobre backend, cloud y buenas prácticas de ingeniería.
+Mi interés en la ingeniería de software no termina cuando una aplicación funciona. También quiero entender qué sucede detrás: **cómo se despliega, cómo se protege, cómo se automatiza y cómo se mantiene operativa**, aprendiendo continuamente nuevos paradigmas para aplicar la solución correcta en el lugar correcto.
 
-## Stack
+Estoy enfocado en **automatización con agentes (MCP), modelos generativos (LLMs), Python, Machine Learning, data science y pipelines de datos**.
 
-<div align="center">
+## Stack técnico
 
-**Backend & Datos**
+**SYS.01 · LLMs, Agentes & AI Coding**
+Flujos AI-Native, agentes autónomos, MCP y automatización.
+
+![LLMs](https://img.shields.io/badge/LLMs_%26_Prompting-10A37F?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/Agentes_IA_(MCP)-8B5CF6?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-181717?style=flat-square&logo=openai&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-181717?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**SYS.02 · Data Science, ML & Python**
+Pipelines de datos, análisis exploratorio, visualización y redes neuronales.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas_%26_NumPy-150458?style=flat-square&logo=pandas&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/SQL_%26_PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PowerBI](https://img.shields.io/badge/PowerBI_%26_Excel-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**SYS.03 · Desarrollo, Infra & Idiomas**
+Frontend, servicios backend, contenedores y entornos Linux.
+
+![React](https://img.shields.io/badge/React_%26_TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js_(Express)-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(CLI)-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git_%2F_GitHub-F05032?style=flat-square&logo=git&logoColor=white)
+![Idiomas](https://img.shields.io/badge/Espa%C3%B1ol_%C2%B7_Ingl%C3%A9s_B1-6B7280?style=flat-square)
 
-**Frontend & Móvil**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Android, Redes & Herramientas**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4B6E8C?style=flat-square&logoColor=white)
-
-</div>
-
-## Proyectos destacados
+## Casos técnicos y proyectos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [Vortemis.io](https://github.com/Geovanny001/Vortemis.io)
-Plataforma pasiva de telemetría para SOC. Ingesta de Zeek/tshark, scoring con un autoencoder de PyTorch, mapeo a MITRE ATT&CK y dashboard en Streamlit.
+### 🛡️ Vortemis.io — Telemetría de Red & Detección MITRE
+`IA / PyTorch · En desarrollo`
 
-`Python` · `PyTorch` · `PostgreSQL` · `Streamlit` · `Docker`
+Plataforma para visualización de telemetría de red que evalúa anomalías por umbral de riesgo y las clasifica en **5 técnicas MITRE ATT&CK** usando un motor **PyTorch** y **PostgreSQL**. Diseñada bajo **Arquitectura Hexagonal** para escalar hacia nuevas plataformas sin reescribir el núcleo.
+
+`PyTorch` · `PostgreSQL` · `Arquitectura Hexagonal` · `MITRE ATT&CK`
+
+[Ver repositorio →](https://github.com/Geovanny001/Vortemis.io)
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 [vortemis-mobile](https://github.com/Geovanny001/vortemis-mobile)
-Consola móvil de Vortemis.io: dashboard en tiempo real de flujos, anomalías y tácticas MITRE.
+### 🤖 Plataforma de Gestión de Reclamos — INTELFON
+`IA & Agentes · NDA · Confidencial`
 
-`Expo` · `React Native` · `TypeScript`
+Migré la infraestructura de Google Sheets a **PostgreSQL (+40% rendimiento)**, reestructuré flujos en **n8n** con 100% de integridad y moví microprocesos a una **API en Node.js (-25% tiempo de ejecución)**, apoyado en **agentes de IA (MCP)**.
+
+`Agentes IA (MCP)` · `n8n` · `Node.js / Express` · `PostgreSQL`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [Parcial3](https://github.com/Geovanny001/Parcial3)
-Aplicación e-commerce con enfoque en componentes reutilizables y flujo de compra.
+### 📊 Análisis de Datos & ML — GCI Matsuo Lab
+`Data & ML`
 
-`TypeScript` · `React` · `CSS`
+Análisis exploratorio, limpieza y transformación de conjuntos de datos con **Python, Pandas, NumPy y Matplotlib**, aplicando modelos de **Machine Learning e IA** para la resolución de problemas de negocio.
+
+`Python` · `Pandas & NumPy` · `PyTorch / Matplotlib` · `SQL / PowerBI`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧅 [tor-nmap](https://github.com/Geovanny001/tor-nmap)
-Entorno Docker con Tor + Nmap + proxychains4 para reconocimiento anonimizado de red.
+### 🔗 Wallets Web3 & Identidad Descentralizada — Fundación Emprende Hoy
+`Backend & Arquitectura · NDA · Confidencial`
 
-`Docker` · `Tor` · `Nmap`
+Interfaces responsivas para **wallets Web3** en **React y TypeScript** junto a servicios backend en **Node.js**, validando **+500 transacciones simuladas por sprint** e integrando protocolos de **identidad digital descentralizada**.
+
+`React & TypeScript` · `Tailwind CSS` · `Node.js` · `Wallets & DApps`
 
 </td>
 </tr>
 </table>
+
+## Experiencia y formación
+
+| Fecha | Rol | Organización |
+| :-- | :-- | :-- |
+| **Nov 2026 — Presente** | Deploy and Manage Generative AI Models | Google Cloud Skills Boost · Ruta de aprendizaje |
+| **Sep 2026 — Presente** | GCI Data Science and AI | Universidad de Tokio (Matsuo Lab) · Remoto |
+| **Abr 2026 — May 2026** | AI Automation Developer | INTELFON · La Libertad, El Salvador |
+| **Ene 2025 — May 2025** | Desarrollador Web3 & Blockchain | Fundación Emprende Hoy · San Salvador |
+| **Ene 2023 — Presente** | Ingeniería en Desarrollo de Software · Último año | Universidad Francisco Gavidia (UFG) · San Salvador |
+
+<details>
+<summary><strong>Ver detalle de cada experiencia</strong></summary>
+
+<br>
+
+**Deploy and Manage Generative AI Models** · Google Cloud Skills Boost
+Formación enfocada en modelos de IA generativa y LLMs: despliegue, gestión y escalado de modelos en Google Cloud Platform.
+
+**GCI Data Science and AI** · Universidad de Tokio (Matsuo Lab) — Remoto
+Análisis de datos con Python (Pandas, NumPy), ecosistema de Machine Learning, Inteligencia Artificial y resolución de problemas aplicados.
+
+**AI Automation Developer** · INTELFON — La Libertad, El Salvador
+Plataforma de gestión de reclamos: migración de Google Sheets a PostgreSQL (+40% rendimiento), reestructuración de flujos en n8n, migración de microprocesos a Node.js (-25% tiempo de ejecución) y orquestación de desarrollo ágil con agentes de IA (MCP).
+
+**Desarrollador Web3 & Blockchain** · Fundación Emprende Hoy — San Salvador
+Interfaces para wallets Web3 en React, TypeScript y Tailwind CSS, backend en Node.js (+500 transacciones simuladas por sprint), protocolos de identidad digital descentralizada y modelado de arquitectura DApps (-20% tiempo de planificación).
+
+**Ingeniería en Desarrollo de Software** · Universidad Francisco Gavidia (UFG) — San Salvador
+4.º año aprobado. Formación en arquitectura de software, bases de datos, estructuras de datos y metodologías ágiles.
+
+</details>
+
+## Certificaciones y badges
+
+- ![AWS](https://img.shields.io/badge/AWS_Academy-Graduate_%E2%80%94_Cloud_Developing-FF9900?style=flat-square&logo=amazonaws&logoColor=white) **AWS Academy Graduate — Cloud Developing** · Training Badge
+- ![Anthropic](https://img.shields.io/badge/Anthropic_%C2%B7_Claude_Academy-Claude_Code_101-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Code 101** · Certification
+- ![Platzi](https://img.shields.io/badge/Platzi-Patrones_de_Dise%C3%B1o_de_Software-98CA3F?style=flat-square&logo=platzi&logoColor=white) **Curso de Introducción a los Patrones de Diseño de Software** · Certificado
 
 ## Estadísticas de GitHub
 
@@ -103,18 +153,16 @@ Entorno Docker con Tor + Nmap + proxychains4 para reconocimiento anonimizado de 
 
 </div>
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Geovanny001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
 ---
 
 <div align="center">
 
-💡 **Abierto a colaborar** en proyectos de seguridad, Web3 y datos.
-Si algo de lo que ves te interesa, ¡escríbeme!
+## Construyamos algo con IA
+
+Ubicado en **San Salvador, El Salvador**. Disponible para colaborar en proyectos de **IA, automatización con agentes (MCP), LLMs, Machine Learning y pipelines de datos**.
+
+[![Email](https://img.shields.io/badge/carlesriveramarroquin%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlesriveramarroquin@gmail.com)
+[![GitHub](https://img.shields.io/badge/Geovanny001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Geovanny001)
 
 <img src="https://komarev.com/ghpvc/?username=Geovanny001&style=flat-square&color=8B5CF6" alt="Profile views" />
 
