@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Desarrollador+de+Software;IA+%C2%B7+Datos+%C2%B7+Automatizaci%C3%B3n;Agentes+(MCP)+%26+LLMs;Python+%C2%B7+PyTorch+%C2%B7+PostgreSQL" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Desarrollador+de+Software;IA+%C2%B7+Datos+%C2%B7+Automatizaci%C3%B3n;Agentes+%28MCP%29+%26+LLMs;Python+%C2%B7+PyTorch+%C2%B7+PostgreSQL" alt="Typing SVG" />
 
 # Carles Geovanny Rivera Marroquín
 
@@ -28,7 +28,7 @@ Estoy enfocado en **automatización con agentes (MCP), modelos generativos (LLMs
 Flujos AI-Native, agentes autónomos, MCP y automatización.
 
 ![LLMs](https://img.shields.io/badge/LLMs_%26_Prompting-10A37F?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/Agentes_IA_(MCP)-8B5CF6?style=flat-square)
+![MCP](https://img.shields.io/badge/Agentes_IA_%28MCP%29-8B5CF6?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-181717?style=flat-square&logo=openai&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-181717?style=flat-square)
@@ -49,9 +49,9 @@ Pipelines de datos, análisis exploratorio, visualización y redes neuronales.
 Frontend, servicios backend, contenedores y entornos Linux.
 
 ![React](https://img.shields.io/badge/React_%26_TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js_(Express)-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js_%28Express%29-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_(CLI)-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux_%28CLI%29-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git_%2F_GitHub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/Espa%C3%B1ol_%C2%B7_Ingl%C3%A9s_B1-6B7280?style=flat-square)
 
