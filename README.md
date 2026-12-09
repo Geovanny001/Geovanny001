@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Desarrollador+de+Software;IA+%C2%B7+Datos+%C2%B7+Automatizaci%C3%B3n;Agentes+%28MCP%29+%26+LLMs;Python+%C2%B7+PyTorch+%C2%B7+PostgreSQL" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=720&lines=Desarrollador+de+Software;IA+%C2%B7+Datos+%C2%B7+Automatizaci%C3%B3n;Agentes+%28MCP%29+%26+LLMs" alt="Typing SVG" />
 
 # Carles Geovanny Rivera Marroquín
 
@@ -9,6 +9,7 @@
 Estudiante de último año de **Ing. en Desarrollo de Software** (UFG) · Participante de **GCI Data Science and AI**, Matsuo Lab (Universidad de Tokio)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Geovanny001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Geovanny001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-carles--marroquin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carles-marroquin)
 [![Email](https://img.shields.io/badge/Email-carlesriveramarroquin%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlesriveramarroquin@gmail.com)
 [![Ubicación](https://img.shields.io/badge/San_Salvador-El_Salvador-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -143,27 +144,3 @@ Interfaces para wallets Web3 en React, TypeScript y Tailwind CSS, backend en Nod
 - ![AWS](https://img.shields.io/badge/AWS_Academy-Graduate_%E2%80%94_Cloud_Developing-FF9900?style=flat-square&logo=amazonaws&logoColor=white) **AWS Academy Graduate — Cloud Developing** · Training Badge
 - ![Anthropic](https://img.shields.io/badge/Anthropic_%C2%B7_Claude_Academy-Claude_Code_101-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Code 101** · Certification
 - ![Platzi](https://img.shields.io/badge/Platzi-Patrones_de_Dise%C3%B1o_de_Software-98CA3F?style=flat-square&logo=platzi&logoColor=white) **Curso de Introducción a los Patrones de Diseño de Software** · Certificado
-
-## Estadísticas de GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Geovanny001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geovanny001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-## Construyamos algo con IA
-
-Ubicado en **San Salvador, El Salvador**. Disponible para colaborar en proyectos de **IA, automatización con agentes (MCP), LLMs, Machine Learning y pipelines de datos**.
-
-[![Email](https://img.shields.io/badge/carlesriveramarroquin%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlesriveramarroquin@gmail.com)
-[![GitHub](https://img.shields.io/badge/Geovanny001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Geovanny001)
-
-<img src="https://komarev.com/ghpvc/?username=Geovanny001&style=flat-square&color=8B5CF6" alt="Profile views" />
-
-</div>
