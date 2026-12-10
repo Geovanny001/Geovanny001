@@ -61,7 +61,7 @@ Frontend, servicios backend, contenedores y entornos Linux.
 | Proyecto | Enfoque & Stack | Estado |
 | :--- | :--- | :--- |
 | **[Vortemis.io](https://github.com/Geovanny001/Vortemis.io)** | Telemetría de red y detección de anomalías (5 técnicas MITRE ATT&CK) con **PyTorch**, **PostgreSQL** y **Arquitectura Hexagonal** | En desarrollo · Público |
-| **Agentes PR con LangChain** *(Noosphare)* | Automatización y revisión inteligente de Pull Requests mediante **agentes de IA**, **LangChain** y flujos con **LLMs** | Organización · Noosphare |
+| **[Agentes PR con LangChain](https://github.com/noosphere-group/pr-control-agents)** *(Noosphere)* | Automatización y revisión inteligente de Pull Requests mediante **agentes de IA**, **LangChain** y flujos con **LLMs** | Organización · Noosphere |
 | **Plataforma de Gestión de Reclamos** *(INTELFON)* | Automatización con **Agentes IA (MCP)**, **n8n**, **Node.js / Express** y **PostgreSQL** (+40% rendimiento, -25% ejecución) | Producción · NDA |
 | **Análisis de Datos & ML** *(GCI Matsuo Lab)* | Pipelines de limpieza, análisis exploratorio y modelos de **Machine Learning** con **Python, Pandas, NumPy, PyTorch y SQL** | Académico · U. de Tokio |
 | **Wallets Web3 & Identidad Descentralizada** *(Emprende Hoy)* | Interfaces en **React & TypeScript** y servicios backend en **Node.js** para validación de transacciones y DApps | Producción · NDA |
