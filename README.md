@@ -69,5 +69,5 @@ Frontend, servicios backend, contenedores y entornos Linux.
 ---
 
 <div align="center">
-<sub>🔒 <em>La mayor parte de mi trabajo en producción está bajo NDA. Con gusto podemos revisar la arquitectura en detalle.</em></sub>
+<sub><em>La mayor parte de mi trabajo en producción está bajo NDA.</em></sub>
 </div>
