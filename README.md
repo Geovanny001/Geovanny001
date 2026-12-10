@@ -66,24 +66,8 @@ Frontend, servicios backend, contenedores y entornos Linux.
 | **Análisis de Datos & ML** *(GCI Matsuo Lab)* | Pipelines de limpieza, análisis exploratorio y modelos de **Machine Learning** con **Python, Pandas, NumPy, PyTorch y SQL** | Académico · U. de Tokio |
 | **Wallets Web3 & Identidad Descentralizada** *(Emprende Hoy)* | Interfaces en **React & TypeScript** y servicios backend en **Node.js** para validación de transacciones y DApps | Producción · NDA |
 
-## Experiencia y formación
-
-| Periodo | Rol / Programa | Organización |
-| :--- | :--- | :--- |
-| **Nov 2026 — Presente** | Deploy and Manage Generative AI Models | Google Cloud Skills Boost |
-| **Sep 2026 — Presente** | GCI Data Science and AI | Universidad de Tokio (Matsuo Lab) |
-| **Abr 2026 — May 2026** | AI Automation Developer | INTELFON · El Salvador |
-| **Ene 2025 — May 2025** | Desarrollador Web3 & Blockchain | Fundación Emprende Hoy |
-| **Ene 2023 — Presente** | Ingeniería en Desarrollo de Software *(Último año)* | Universidad Francisco Gavidia (UFG) |
-
-## Certificaciones y badges
-
-- ![AWS](https://img.shields.io/badge/AWS_Academy-Graduate_%E2%80%94_Cloud_Developing-FF9900?style=flat-square&logo=amazonaws&logoColor=white) **AWS Academy Graduate — Cloud Developing** · Training Badge
-- ![Anthropic](https://img.shields.io/badge/Anthropic_%C2%B7_Claude_Academy-Claude_Code_101-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Code 101** · Certification
-- ![Platzi](https://img.shields.io/badge/Platzi-Patrones_de_Dise%C3%B1o_de_Software-98CA3F?style=flat-square&logo=platzi&logoColor=white) **Curso de Introducción a los Patrones de Diseño de Software** · Certificado
-
 ---
 
 <div align="center">
-<sub>🔒 <em>Nota: La mayor parte de mi trabajo profesional en producción se encuentra bajo acuerdos de confidencialidad (NDA), por lo que el código fuente de esos proyectos es privado. Para más detalles sobre mi experiencia o colaboraciones, puedes contactarme por <a href="https://www.linkedin.com/in/carles-marroquin">LinkedIn</a>.</em></sub>
+<sub>🔒 <em>La mayor parte de mi trabajo en producción está bajo NDA. Con gusto podemos revisar la arquitectura en detalle.</em></sub>
 </div>
