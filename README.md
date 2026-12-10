@@ -56,91 +56,33 @@ Frontend, servicios backend, contenedores y entornos Linux.
 ![Git](https://img.shields.io/badge/Git_%2F_GitHub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/Espa%C3%B1ol_%C2%B7_Ingl%C3%A9s_B1-6B7280?style=flat-square)
 
-## Casos técnicos y proyectos
+## Proyectos destacados
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ Vortemis.io — Telemetría de Red & Detección MITRE
-`IA / PyTorch · En desarrollo`
-
-Plataforma para visualización de telemetría de red que evalúa anomalías por umbral de riesgo y las clasifica en **5 técnicas MITRE ATT&CK** usando un motor **PyTorch** y **PostgreSQL**. Diseñada bajo **Arquitectura Hexagonal** para escalar hacia nuevas plataformas sin reescribir el núcleo.
-
-`PyTorch` · `PostgreSQL` · `Arquitectura Hexagonal` · `MITRE ATT&CK`
-
-[Ver repositorio →](https://github.com/Geovanny001/Vortemis.io)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Plataforma de Gestión de Reclamos — INTELFON
-`IA & Agentes · NDA · Confidencial`
-
-Migré la infraestructura de Google Sheets a **PostgreSQL (+40% rendimiento)**, reestructuré flujos en **n8n** con 100% de integridad y moví microprocesos a una **API en Node.js (-25% tiempo de ejecución)**, apoyado en **agentes de IA (MCP)**.
-
-`Agentes IA (MCP)` · `n8n` · `Node.js / Express` · `PostgreSQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Análisis de Datos & ML — GCI Matsuo Lab
-`Data & ML`
-
-Análisis exploratorio, limpieza y transformación de conjuntos de datos con **Python, Pandas, NumPy y Matplotlib**, aplicando modelos de **Machine Learning e IA** para la resolución de problemas de negocio.
-
-`Python` · `Pandas & NumPy` · `PyTorch / Matplotlib` · `SQL / PowerBI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔗 Wallets Web3 & Identidad Descentralizada — Fundación Emprende Hoy
-`Backend & Arquitectura · NDA · Confidencial`
-
-Interfaces responsivas para **wallets Web3** en **React y TypeScript** junto a servicios backend en **Node.js**, validando **+500 transacciones simuladas por sprint** e integrando protocolos de **identidad digital descentralizada**.
-
-`React & TypeScript` · `Tailwind CSS` · `Node.js` · `Wallets & DApps`
-
-</td>
-</tr>
-</table>
+| Proyecto | Enfoque & Stack | Estado |
+| :--- | :--- | :--- |
+| **[Vortemis.io](https://github.com/Geovanny001/Vortemis.io)** | Telemetría de red y detección de anomalías (5 técnicas MITRE ATT&CK) con **PyTorch**, **PostgreSQL** y **Arquitectura Hexagonal** | En desarrollo · Público |
+| **Plataforma de Gestión de Reclamos** *(INTELFON)* | Automatización con **Agentes IA (MCP)**, **n8n**, **Node.js / Express** y **PostgreSQL** (+40% rendimiento, -25% ejecución) | Producción · NDA |
+| **Análisis de Datos & ML** *(GCI Matsuo Lab)* | Pipelines de limpieza, análisis exploratorio y modelos de **Machine Learning** con **Python, Pandas, NumPy, PyTorch y SQL** | Académico · U. de Tokio |
+| **Wallets Web3 & Identidad Descentralizada** *(Emprende Hoy)* | Interfaces en **React & TypeScript** y servicios backend en **Node.js** para validación de transacciones y DApps | Producción · NDA |
 
 ## Experiencia y formación
 
-| Fecha | Rol | Organización |
-| :-- | :-- | :-- |
-| **Nov 2026 — Presente** | Deploy and Manage Generative AI Models | Google Cloud Skills Boost · Ruta de aprendizaje |
-| **Sep 2026 — Presente** | GCI Data Science and AI | Universidad de Tokio (Matsuo Lab) · Remoto |
-| **Abr 2026 — May 2026** | AI Automation Developer | INTELFON · La Libertad, El Salvador |
-| **Ene 2025 — May 2025** | Desarrollador Web3 & Blockchain | Fundación Emprende Hoy · San Salvador |
-| **Ene 2023 — Presente** | Ingeniería en Desarrollo de Software · Último año | Universidad Francisco Gavidia (UFG) · San Salvador |
-
-<details>
-<summary><strong>Ver detalle de cada experiencia</strong></summary>
-
-<br>
-
-**Deploy and Manage Generative AI Models** · Google Cloud Skills Boost
-Formación enfocada en modelos de IA generativa y LLMs: despliegue, gestión y escalado de modelos en Google Cloud Platform.
-
-**GCI Data Science and AI** · Universidad de Tokio (Matsuo Lab) — Remoto
-Análisis de datos con Python (Pandas, NumPy), ecosistema de Machine Learning, Inteligencia Artificial y resolución de problemas aplicados.
-
-**AI Automation Developer** · INTELFON — La Libertad, El Salvador
-Plataforma de gestión de reclamos: migración de Google Sheets a PostgreSQL (+40% rendimiento), reestructuración de flujos en n8n, migración de microprocesos a Node.js (-25% tiempo de ejecución) y orquestación de desarrollo ágil con agentes de IA (MCP).
-
-**Desarrollador Web3 & Blockchain** · Fundación Emprende Hoy — San Salvador
-Interfaces para wallets Web3 en React, TypeScript y Tailwind CSS, backend en Node.js (+500 transacciones simuladas por sprint), protocolos de identidad digital descentralizada y modelado de arquitectura DApps (-20% tiempo de planificación).
-
-**Ingeniería en Desarrollo de Software** · Universidad Francisco Gavidia (UFG) — San Salvador
-4.º año aprobado. Formación en arquitectura de software, bases de datos, estructuras de datos y metodologías ágiles.
-
-</details>
+| Periodo | Rol / Programa | Organización |
+| :--- | :--- | :--- |
+| **Nov 2026 — Presente** | Deploy and Manage Generative AI Models | Google Cloud Skills Boost |
+| **Sep 2026 — Presente** | GCI Data Science and AI | Universidad de Tokio (Matsuo Lab) |
+| **Abr 2026 — May 2026** | AI Automation Developer | INTELFON · El Salvador |
+| **Ene 2025 — May 2025** | Desarrollador Web3 & Blockchain | Fundación Emprende Hoy |
+| **Ene 2023 — Presente** | Ingeniería en Desarrollo de Software *(Último año)* | Universidad Francisco Gavidia (UFG) |
 
 ## Certificaciones y badges
 
 - ![AWS](https://img.shields.io/badge/AWS_Academy-Graduate_%E2%80%94_Cloud_Developing-FF9900?style=flat-square&logo=amazonaws&logoColor=white) **AWS Academy Graduate — Cloud Developing** · Training Badge
 - ![Anthropic](https://img.shields.io/badge/Anthropic_%C2%B7_Claude_Academy-Claude_Code_101-D97757?style=flat-square&logo=anthropic&logoColor=white) **Claude Code 101** · Certification
 - ![Platzi](https://img.shields.io/badge/Platzi-Patrones_de_Dise%C3%B1o_de_Software-98CA3F?style=flat-square&logo=platzi&logoColor=white) **Curso de Introducción a los Patrones de Diseño de Software** · Certificado
+
+---
+
+<div align="center">
+<sub>🔒 <em>Nota: La mayor parte de mi trabajo profesional en producción se encuentra bajo acuerdos de confidencialidad (NDA), por lo que el código fuente de esos proyectos es privado. Para más detalles sobre mi experiencia o colaboraciones, puedes contactarme por <a href="https://www.linkedin.com/in/carles-marroquin">LinkedIn</a>.</em></sub>
+</div>
